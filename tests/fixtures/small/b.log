@@ -1,0 +1,6 @@
+2025-03-11T10:00:00Z INFO user 5 logged in from 10.0.0.9
+2025-03-11T10:00:10Z ERROR db timeout after 30 s on shard 3
+2025-03-11T10:00:20Z ERROR db timeout after 31 s on shard 4
+2025-03-11T10:00:30Z ERROR db timeout after 32 s on shard 5
+2025-03-11T10:00:40Z ERROR db timeout after 33 s on shard 6
+2025-03-11T10:00:50Z ERROR disk full on volume /dev/sda1
